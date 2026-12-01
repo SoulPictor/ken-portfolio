@@ -22,7 +22,7 @@ const PORTFOLIO_CONFIG = {
   headshotSrc: "/images/headshot.jpg",
 
   // Paste YouTube/Loom embed URLs once recorded (e.g. "https://www.youtube.com/embed/VIDEO_ID")
-  introVideoEmbedUrl: "",
+  introVideoEmbedUrl: "https://youtu.be/lds9qQN6vdo",
   kwadwoTestimonialEmbedUrl: "",
 };
 
