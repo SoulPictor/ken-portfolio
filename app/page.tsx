@@ -17,7 +17,7 @@ const PORTFOLIO_CONFIG = {
     "https://www.upwork.com/freelancers/~017dd942fab1305a1d?mp_source=share",
   onlineJobsUrl: "https://www.onlinejobs.ph/jobseekers/info/1670614",
   resumeUrl:
-    "https://drive.google.com/file/d/1Eo_G22lRuP19oVTseSMmdLFR1BbOMPK3/view?usp=drive_link",
+    "https://drive.google.com/file/d/1eZEdiE2DmeZjvCpUqLBoXb8jUr87fiB3/view?usp=sharing",
   bookCallUrl: "https://cal.com/ken-gonzales/discovery-call",
   headshotSrc: "/images/headshot.jpg",
 
