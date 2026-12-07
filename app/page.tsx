@@ -49,6 +49,12 @@ interface AdPortfolioItem {
 const META_ADS_GALLERY: AdPortfolioItem[] = [
   {
     type: "video",
+    src: "/images/adsreel-book-finisher.mp4",
+    caption:
+      "TOP-PERFORMING AD — Book Finishers Summit 2026 (9:16 Founder UGC Talking-Head & Hook Banner)",
+  },
+  {
+    type: "video",
     src: "/images/adsreel-5.mp4",
     caption: "Hospitality Giveaway Ad — 9:16 Hook & Property Tour Reel",
   },
