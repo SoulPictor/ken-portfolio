@@ -22,7 +22,7 @@ const PORTFOLIO_CONFIG = {
   headshotSrc: "/images/headshot.jpg",
 
   // Paste YouTube/Loom embed URLs once recorded (e.g. "https://www.youtube.com/embed/VIDEO_ID")
-  introVideoEmbedUrl: "https://youtu.be/lds9qQN6vdo",
+  introVideoEmbedUrl: "https://www.youtube.com/embed/lds9qQN6vdo",
   kwadwoTestimonialEmbedUrl: "",
 };
 
@@ -322,15 +322,13 @@ export default function PortfolioPage() {
                 <a
                   key={item.id}
                   href={`#${item.id}`}
-                  className={`relative py-1 text-sm transition-colors duration-200 ${
-                    isActive ? "text-white" : "text-[#737373] hover:text-white"
-                  }`}
+                  className={`relative py-1 text-sm transition-colors duration-200 ${isActive ? "text-white" : "text-[#737373] hover:text-white"
+                    }`}
                 >
                   {item.label}
                   <span
-                    className={`absolute bottom-0 left-0 h-[1px] bg-white transition-all duration-300 ${
-                      isActive ? "w-full" : "w-0"
-                    }`}
+                    className={`absolute bottom-0 left-0 h-[1px] bg-white transition-all duration-300 ${isActive ? "w-full" : "w-0"
+                      }`}
                   />
                 </a>
               );
@@ -475,11 +473,10 @@ export default function PortfolioPage() {
                     key={tab}
                     type="button"
                     onClick={() => setSelectedFilter(tab)}
-                    className={`cursor-pointer border-b pb-1 text-xs uppercase tracking-[0.12em] transition-colors ${
-                      active
+                    className={`cursor-pointer border-b pb-1 text-xs uppercase tracking-[0.12em] transition-colors ${active
                         ? "border-white text-white"
                         : "border-transparent text-[#666666] hover:text-white"
-                    }`}
+                      }`}
                   >
                     {tab}
                   </button>
@@ -822,7 +819,8 @@ export default function PortfolioPage() {
                   src={PORTFOLIO_CONFIG.introVideoEmbedUrl}
                   title="Ken Gonzales 1-Minute Intro"
                   className="h-full w-full"
-                  allow="autoplay; fullscreen; picture-in-picture"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                   allowFullScreen
                 />
               ) : (
